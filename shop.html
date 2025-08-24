@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>E-Shop | Shop</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1 class="logo">E-Shop</h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="shop.html" class="active">Shop</a>
+      <a href="product.html">Product</a>
+      <a href="cart.html">Cart</a>
+      <a href="checkout.html">Checkout</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2 class="page-title">Shop Our Products</h2>
+    <div class="product-list">
+
+      <!-- Product 1 -->
+      <div class="product-item">
+        <img src="images/headphones.jpg" alt="Wireless Headphones">
+        <div class="product-details">
+          <h3>Wireless Headphones</h3>
+          <p>$59.99</p>
+          <button class="add-to-cart">Add to Cart</button>
+          <button class="view-product"
+            data-name="Wireless Headphones"
+            data-price="59.99"
+            data-image="images/headphones.jpg"
+            data-description="High-quality wireless headphones with noise cancellation.">
+            View Product
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 2 -->
+      <div class="product-item">
+        <img src="images/smartwatch.jpg" alt="Smartwatch Pro X">
+        <div class="product-details">
+          <h3>Smartwatch Pro X</h3>
+          <p>$129.99</p>
+          <button class="add-to-cart">Add to Cart</button>
+          <button class="view-product"
+            data-name="Smartwatch Pro X"
+            data-price="129.99"
+            data-image="images/smartwatch.jpg"
+            data-description="Feature-rich smartwatch with fitness tracking and long battery life.">
+            View Product
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 3 -->
+      <div class="product-item">
+        <img src="images/backpack.jpg" alt="Travel Backpack">
+        <div class="product-details">
+          <h3>Travel Backpack</h3>
+          <p>$49.99</p>
+          <button class="add-to-cart">Add to Cart</button>
+          <button class="view-product"
+            data-name="Travel Backpack"
+            data-price="49.99"
+            data-image="images/backpack.jpg"
+            data-description="Durable and spacious backpack perfect for travel and daily use.">
+            View Product
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 4 -->
+      <div class="product-item">
+        <img src="images/shoes.jpg" alt="Running Shoes">
+        <div class="product-details">
+          <h3>Running Shoes</h3>
+          <p>$79.99</p>
+          <button class="add-to-cart">Add to Cart</button>
+          <button class="view-product"
+            data-name="Running Shoes"
+            data-price="79.99"
+            data-image="images/shoes.jpg"
+            data-description="Comfortable running shoes designed for performance and style.">
+            View Product
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 5 -->
+      <div class="product-item">
+        <img src="images/camera.jpg" alt="Digital Camera">
+        <div class="product-details">
+          <h3>Digital Camera</h3>
+          <p>$299.99</p>
+          <button class="add-to-cart">Add to Cart</button>
+          <button class="view-product"
+            data-name="Digital Camera"
+            data-price="299.99"
+            data-image="images/camera.jpg"
+            data-description="Capture stunning photos and videos with this high-resolution digital camera.">
+            View Product
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 6 -->
+      <div class="product-item">
+        <img src="images/laptop.jpg" alt="Gaming Laptop">
+        <div class="product-details">
+          <h3>Gaming Laptop</h3>
+          <p>$999.99</p>
+          <button class="add-to-cart">Add to Cart</button>
+          <button class="view-product"
+            data-name="Gaming Laptop"
+            data-price="999.99"
+            data-image="images/laptop.jpg"
+            data-description="High-performance gaming laptop with powerful graphics and fast processor.">
+            View Product
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 7 -->
+      <div class="product-item">
+        <img src="images/glasses.jpg" alt="Stylish Sunglasses">
+        <div class="product-details">
+          <h3>Stylish Sunglasses</h3>
+          <p>$39.99</p>
+          <button class="add-to-cart">Add to Cart</button>
+          <button class="view-product"
+            data-name="Stylish Sunglasses"
+            data-price="39.99"
+            data-image="images/glasses.jpg"
+            data-description="Trendy sunglasses with UV protection for all-day comfort.">
+            View Product
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 8 -->
+      <div class="product-item">
+        <img src="images/watch.jpg" alt="Classic Leather Watch">
+        <div class="product-details">
+          <h3>Classic Leather Watch</h3>
+          <p>$89.99</p>
+          <button class="add-to-cart">Add to Cart</button>
+          <button class="view-product"
+            data-name="Classic Leather Watch"
+            data-price="89.99"
+            data-image="images/watch.jpg"
+            data-description="Elegant leather watch with timeless design.">
+            View Product
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 9 -->
+      <div class="product-item">
+        <img src="images/drone.jpg" alt="4K Drone">
+        <div class="product-details">
+          <h3>4K Drone</h3>
+          <p>$499.99</p>
+          <button class="add-to-cart">Add to Cart</button>
+          <button class="view-product"
+            data-name="4K Drone"
+            data-price="499.99"
+            data-image="images/drone.jpg"
+            data-description="Advanced 4K drone with GPS and extended flight time.">
+            View Product
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 10 -->
+      <div class="product-item">
+        <img src="images/speaker.jpg" alt="Bluetooth Speaker">
+        <div class="product-details">
+          <h3>Bluetooth Speaker</h3>
+          <p>$45.99</p>
+          <button class="add-to-cart">Add to Cart</button>
+          <button class="view-product"
+            data-name="Bluetooth Speaker"
+            data-price="45.99"
+            data-image="images/speaker.jpg"
+            data-description="Portable Bluetooth speaker with deep bass and long battery life.">
+            View Product
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 11 -->
+      <div class="product-item">
+        <img src="images/tshirt.jpg" alt="Graphic T-Shirt">
+        <div class="product-details">
+          <h3>Graphic T-Shirt</h3>
+          <p>$19.99</p>
+          <button class="add-to-cart">Add to Cart</button>
+          <button class="view-product"
+            data-name="Graphic T-Shirt"
+            data-price="19.99"
+            data-image="images/tshirt.jpg"
+            data-description="Comfortable cotton t-shirt with stylish graphic print.">
+            View Product
+          </button>
+        </div>
+      </div>
+
+      <!-- Product 12 -->
+      <div class="product-item">
+        <img src="images/bag.jpg" alt="Modern Leather Bag">
+        <div class="product-details">
+          <h3>Modern Leather Bag</h3>
+          <p>$149.99</p>
+          <button class="add-to-cart">Add to Cart</button>
+          <button class="view-product"
+            data-name="Modern Leather Bag"
+            data-price="149.99"
+            data-image="images/bag.jpg"
+            data-description="Premium leather bag with modern design and multiple compartments.">
+            View Product
+          </button>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 E-Shop. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
